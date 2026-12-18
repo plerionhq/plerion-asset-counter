@@ -2178,6 +2178,10 @@
       {
         "resource": "Parameter",
         "resourceType": "AWS::SSM::Parameter"
+      },
+      {
+        "resource": "Activation",
+        "resourceType": "AWS::SSM::Activation"
       }
     ],
     "regions": [
